@@ -1,0 +1,40 @@
+# Environment
+.env
+.env.local
+.env.production
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+client/dist/
+client/build/
+
+# Uploads (user-generated content)
+server/uploads/
+
+# Large data files
+server/scraped-json/archive/
+server/scraped-data/
+server/scripts/output/
+server/scripts/data/
+server/unique-values.json
+server/update-report_*.json
+server/scrape-discovery-result.json
+server/diagnosis-report.txt
+server/scripts/progress.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/

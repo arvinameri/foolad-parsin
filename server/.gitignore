@@ -1,0 +1,29 @@
+# Environment
+.env
+.env.local
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Uploads
+uploads/
+
+# Large scraped data
+scraped-json/archive/
+scraped-data/
+scripts/output/
+scripts/data/
+unique-values.json
+update-report_*.json
+scrape-discovery-result.json
+diagnosis-report.txt
+scripts/progress.json
+scraped-json/
+products_sample.json
+# Logs
+*.log
+
+# OS
+.DS_Store
