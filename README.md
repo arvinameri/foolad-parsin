@@ -250,7 +250,7 @@ This project was developed as a client freelance project. Source code is shared 
 <div align="center">
   <h3>Built by Arvin Ameri</h3>
 
-  <p>📍 Amsterdam, Netherlands &nbsp;|&nbsp; Full-Stack Developer</p>
+  <p>📍 Zanjan, Iran &nbsp;|&nbsp; Full-Stack Developer</p>
 
   <p>
 <a href="https://www.linkedin.com/in/arvinameri">
