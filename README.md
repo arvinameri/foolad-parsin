@@ -21,7 +21,7 @@
   </p>
 
   <p>
-    <a href="https://github.com/arvinameri/foolad-parsin">View Repository</a>
+    <a href="#-getting-started">View Repository</a>
     ·
     <a href="https://github.com/arvinameri/foolad-parsin/issues">Report Bug</a>
     ·
@@ -83,15 +83,15 @@ The platform combines a high-performance multilingual storefront with a complete
 ## 🧱 Tech Stack
 
 | Layer            | Technologies                                                        |
-| ---------------- | ------------------------------------------------------------------- |
-| **Frontend**     | React 18, Vite, Tailwind CSS, React Router v6, Framer Motion, Axios |
+| ---------------- | -------------------------------------------------------------------- |
+| **Frontend**     | React 18, Vite, Tailwind CSS, React Router v6, Framer Motion, Axios  |
 | **Backend**      | Node.js, Express.js, REST API (18 route modules)                    |
-| **Database**     | MongoDB, Mongoose ODM (15 models)                                   |
+| **Database**     | MongoDB, Mongoose ODM (15 models)                                    |
 | **Auth**         | JWT access tokens, bcrypt password hashing                          |
-| **Scraper**      | Node.js custom crawler, node-cron scheduler, JSON archiving         |
-| **i18n**         | Custom React Context — FA/EN/AR with RTL/LTR auto-switching         |
-| **File Uploads** | Multer (image management)                                           |
-| **Email**        | Nodemailer + Gmail SMTP                                             |
+| **Scraper**      | Node.js custom crawler, node-cron scheduler, JSON archiving          |
+| **i18n**         | Custom React Context — FA/EN/AR with RTL/LTR auto-switching          |
+| **File Uploads** | Multer (image management)                                            |
+| **Email**        | Nodemailer + Gmail SMTP                                               |
 
 ---
 
@@ -156,6 +156,7 @@ foolad-parsin/
 │   └── utils/                # Scraper engine, email, JSON importer
 │
 └── scraper/                  # Standalone scraper module
+```
 
 ---
 
@@ -169,27 +170,30 @@ foolad-parsin/
 
 ### 1 — Clone
 
-bash
+```bash
 git clone https://github.com/arvinameri/foolad-parsin.git
 cd foolad-parsin
+```
 
 ### 2 — Backend setup
 
-bash
+```bash
 cd server
 npm install
 cp .env.example .env
 # Open .env and fill in your values
 npm start
+```
 
 ### 3 — Frontend setup
 
-bash
+```bash
 cd ../client
 npm install
 npm run dev
+```
 
-The app runs at **http://localhost:5173** and the API at **http://localhost:5000**.
+*Access the app at **http://localhost:5173** and the API at **http://localhost:5000***
 
 ---
 
@@ -197,13 +201,14 @@ The app runs at **http://localhost:5173** and the API at **http://localhost:5000
 
 All required keys are documented in `server/.env.example`:
 
-text
+```env
 PORT=5000
 MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=your_jwt_secret
 SMTP_EMAIL=your_email@gmail.com
 SMTP_PASSWORD=your_gmail_app_password
 FROM_EMAIL=noreply@yourdomain.com
+```
 
 ---
 
@@ -212,10 +217,10 @@ FROM_EMAIL=noreply@yourdomain.com
 The platform implements a custom i18n system — no external library — using React Context with a centralized `translations.js` file and server-side translation modules for product categories, factory names, and column labels.
 
 | Language | Code | Direction |
-| --- | --- | --- |
-| Persian | `fa` | RTL |
-| English | `en` | LTR |
-| Arabic | `ar` | RTL |
+| -------- | ---- | --------- |
+| Persian  | `fa` | RTL       |
+| English  | `en` | LTR       |
+| Arabic   | `ar` | RTL       |
 
 RTL/LTR layout switching is handled automatically at the HTML level when the active language changes.
 
@@ -253,12 +258,11 @@ This project was developed as a client freelance project. Source code is shared 
   <p>📍 Zanjan, Iran &nbsp;|&nbsp; Full-Stack Developer</p>
 
   <p>
-<a href="https://www.linkedin.com/in/arvinameri">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://github.com/arvinameri/foolad-parsin">
-<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
+    <a href="https://www.linkedin.com/in/arvinameri">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://github.com/arvinameri/foolad-parsin">
+      <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
   </p>
 </div>
-```
